@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <title>MT Shop – Web Bán Hàng</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <h1>🛒 MT Shop</h1>
+    <p>Shop bán hàng công nghệ uy tín</p>
+
+    <!-- GIỎ HÀNG -->
+    <div class="cart">
+      🛒 Giỏ hàng (<span id="cart-count">0</span>)
+    </div>
+  </header>
+
+  <!-- PRODUCT LIST -->
+  <main class="container">
+    <div class="product">
+      <img src="images/IP_15.png" alt="iPhone 15 Pro">
+      <h3>iPhone 15 Pro</h3>
+      <p class="price">25.000.000₫</p>
+      <button onclick="addToCart('iPhone 15 Pro', 25000000)">
+        Thêm vào giỏ
+      </button>
+    </div>
+
+    <div class="product">
+      <img src="images/Galaxy_S24.png" alt="Samsung S24">
+      <h3>Samsung S24</h3>
+      <p class="price">22.000.000₫</p>
+      <button onclick="addToCart('Samsung S24', 22000000)">
+        Thêm vào giỏ
+      </button>
+    </div>
+
+    <div class="product">
+      <img src="images/MacBook_M2.png" alt="MacBook M2">
+      <h3>MacBook M2</h3>
+      <p class="price">30.000.000₫</p>
+      <button onclick="addToCart('MacBook M2', 30000000)">
+        Thêm vào giỏ
+      </button>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    © 2026 MT Shop | Web bán hàng công nghệ
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
